@@ -2,7 +2,9 @@
 
 Downloads for the Victor Romeo Sierra A-1H Skyraider mod.
 
-**[Download the latest release](https://github.com/VictorRomeoSierra/Skyraider-Releases/releases/latest)**
+**Downloads are paused for now.** We've withdrawn the current release while a new 3D model is added to the mod. The next version will be posted on the [releases page](https://github.com/VictorRomeoSierra/Skyraider-Releases/releases) when it's ready. Thank you to everyone who has tested it so far!
+
+The details below are for when downloads return.
 
 ## Which zip do I need?
 
